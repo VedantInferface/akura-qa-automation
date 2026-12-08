@@ -1,0 +1,19 @@
+
+# Browser Automation
+playwright==1.65.3
+pytest-playwright==0.10.0
+
+# Test Framework
+pytest==9.2.0
+pytest-xdist==3.8.0
+
+# Reporting
+pytest-html==4.2.0
+allure-pytest==2.16.2
+
+# Configuration Management
+python-dotenv==1.2.4
+PyYAML==6.0.4
+
+# API Automation (Future Use)
+requests==2.34.2
